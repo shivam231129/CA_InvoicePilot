@@ -1,0 +1,13 @@
+﻿file,supplier_gstin,buyer_gstin,invoice_number,invoice_date,taxable_amount,discount_amount,cgst_amount,sgst_amount,igst_amount,tcs_amount,round_off_amount,total_amount,document_type
+purchase-clean.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,INV/2025/001,2025-04-15,10000.00,,900.00,900.00,,,,11800.00,invoice
+purchase-wrong-total.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,INV/2025/017,2025-05-02,10000.00,,900.00,900.00,,,,12800.00,invoice
+sales-interstate.pdf,27AABCS5678K1ZS,29AACCG9012M1ZB,S-101,2025-05-10,10000.00,,,,1800.00,,,11800.00,invoice
+purchase-scanned.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,KE-2291,2025-04-22,5000.00,,450.00,450.00,,,,5900.00,invoice
+purchase-photo.jpg,27AAAPL1234C1ZE,27AABCS5678K1ZS,KE-2291,2025-04-22,5000.00,,450.00,450.00,,,,5900.00,invoice
+b2b-two-page.pdf,27AAAPL1234C1ZE,29AACCG9012M1ZB,DW/26-27/0482,2026-11-03,122000.00,5000.00,,,8960.00,130.96,0.04,131091.00,invoice
+b2b-faded-photo.jpg,27AAAPL1234C1ZE,27AABCS5678K1ZS,MT/1189,2026-10-09,125410.60,,11286.95,11286.95,,,0.50,147985.00,invoice
+b2b-reverse-charge.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,SR-771,2026-10-18,8000.00,,,,,,,8000.00,invoice
+retail-inclusive.pdf,27AAAPL1234C1ZE,,FB-20391,2026-11-07,400.00,,29.50,29.50,,,,459.00,retail_receipt
+bill-of-supply.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,114,2026-11-12,2102.50,,,,,,0.50,2103.00,bill_of_supply
+product-bill.pdf,27AAAPL1234C1ZE,27AABCS5678K1ZS,OST/918,2026-11-21,24800.00,,2180.00,2180.00,,,,29160.00,invoice
+unregistered-photo.jpg,,,58,2026-12-05,,,,,,,,2150.00,unregistered_bill
